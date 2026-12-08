@@ -1,0 +1,8 @@
+{
+  "name": "TOÁN 12 THẦY BÌNH - Trắc Nghiệm Theo Bài Học",
+  "description": "Hệ thống quản lý, lưu trữ và luyện tập bài trắc nghiệm Toán lớp 12 theo từng bài học, chuẩn chương trình GDPT với THẦY BÌNH 198",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
